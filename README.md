@@ -1,5 +1,5 @@
 My Portfolio:
-so this is my portfolio and I have wrote about me. it have 4 pages:
+so this is my portfolio and I have wrote about me. I made this so that everyone could know about me. it have 4 pages:
 1. Home: it doesn't have much, just a intro and my photo when I was small.
 2. About: I have wrote a description about me.
 3. Contact: It has email address and phone number (probably not this time).
