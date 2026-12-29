@@ -7,3 +7,4 @@ so this is my portfolio and I have wrote about me. it have 4 pages:
 so this is all about this small portfolio websire of mine.
 Thank You!
 Also you can check out the website at: https://portfolio-noben.netlify.app/
+note: 0% AI was used in making of this project.
